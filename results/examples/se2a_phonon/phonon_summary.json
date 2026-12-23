@@ -1,0 +1,14 @@
+{
+  "mlip": "results/examples/se2a_phonon/disp.npz",
+  "dft": "results/examples/disp_dft.npz",
+  "min_cm1": -1.0989175405227362e-05,
+  "n_imag_lt_minus1": 0,
+  "gamma_max_cm1": 1553.0616861013934,
+  "M_max_cm1": 1413.1314121433797,
+  "K_max_cm1": 1421.1802386969887,
+  "dft_gamma_max_cm1": 1618.3895532170668,
+  "dft_M_max_cm1": 1387.8404434841275,
+  "dft_K_max_cm1": 1355.1352788567933,
+  "gamma_E2g_delta_cm1": -65.32786711567337,
+  "gamma_E2g_rel_err_pct": -4.036597183033797
+}

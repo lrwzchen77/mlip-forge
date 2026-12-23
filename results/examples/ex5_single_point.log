@@ -1,0 +1,27 @@
+DeePMD-kit: Cannot find libcudart.so.12
+DeePMD-kit: Error message: libcudart.so.12: cannot open shared object file: No such file or directory
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinary', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFunction', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinaryEnd', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterVar', library failed to load
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+W1223 10:26:08.871000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.874000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.876000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.877000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.879000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.881000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.883000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.884000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.885000 37265 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:26:08.925000 37265 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+model=dpa4_neo.pt2 natoms=32
+E=-317.604745 eV  E/atom=-9.925148 eV  Fmax=2.631503 eV/A
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaUnregisterFatBinary', library failed to load

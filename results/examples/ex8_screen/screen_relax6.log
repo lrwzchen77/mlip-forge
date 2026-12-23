@@ -1,0 +1,47 @@
+DeePMD-kit: Cannot find libcudart.so.12
+DeePMD-kit: Error message: libcudart.so.12: cannot open shared object file: No such file or directory
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinary', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFunction', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinaryEnd', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterVar', library failed to load
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+W1223 11:19:51.252000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.254000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.257000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.260000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.286000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.288000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.290000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.291000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.293000 82550 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 11:19:51.335000 82550 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+C60                          E_sp=-9.5300 E_rel=-9.5336 Fmax_sp=0.327
+W1223 11:21:04.197000 82550 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+amorphous_C_64               E_sp=-5.0846 E_rel=-6.6556 Fmax_sp=6.507
+W1223 11:22:49.689000 82550 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+bcc_C_3x3x3                  E_sp=-5.3393 E_rel=-5.3393 Fmax_sp=0.000
+W1223 11:22:56.789000 82550 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+diamond_2x2x2                E_sp=-9.8458 E_rel=-9.8458 Fmax_sp=0.000
+W1223 11:23:05.892000 82550 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+fcc_C_2x2x2                  E_sp=-4.7539 E_rel=-4.7539 Fmax_sp=0.000
+W1223 11:23:10.687000 82550 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+graphene_2SV                 E_sp=-9.3761 E_rel=-9.3986 Fmax_sp=2.098
+
+wrote work/ranking_relax6.csv (6 rows)
+Spearman(E_sp, DFT) = 1.000
+Top-5 overlap = 5/5
+Top-5 MLIP: ['C60', 'amorphous_C_64', 'bcc_C_3x3x3', 'diamond_2x2x2', 'graphene_2SV']
+Top-5 DFT : ['C60', 'amorphous_C_64', 'bcc_C_3x3x3', 'diamond_2x2x2', 'graphene_2SV']
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaUnregisterFatBinary', library failed to load

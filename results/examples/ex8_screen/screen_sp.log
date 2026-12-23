@@ -1,0 +1,101 @@
+DeePMD-kit: Cannot find libcudart.so.12
+DeePMD-kit: Error message: libcudart.so.12: cannot open shared object file: No such file or directory
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinary', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFunction', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterFatBinaryEnd', library failed to load
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaRegisterVar', library failed to load
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+W1223 10:32:00.366000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.369000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.371000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.372000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.374000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.376000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.378000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.379000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.381000 44053 torch/_library/triton.py:53] Triton not available, find_triton_kernels = []
+W1223 10:32:00.422000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:06.497000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:11.394000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:18.484000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:28.290000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:33.188000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:36.400000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:39.485000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:43.388000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:47.305000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:32:52.706000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:02.001000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:12.985000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:19.887000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:22.987000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:26.691000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:30.290000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:33.801000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:40.701000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:46.691000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:50.185000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:33:53.985000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:34:01.388000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+W1223 10:34:05.999000 44053 torch/_inductor/package/package.py:120] Loading outdated pt2 file. Please regenerate your package.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+C60                          E_sp=-9.5300 E_rel=nan Fmax_sp=0.327
+amorphous_C_64               E_sp=-5.0846 E_rel=nan Fmax_sp=6.507
+bcc_C_3x3x3                  E_sp=-5.3393 E_rel=nan Fmax_sp=0.000
+diamond_2x2x2                E_sp=-9.8458 E_rel=nan Fmax_sp=0.000
+fcc_C_2x2x2                  E_sp=-4.7539 E_rel=nan Fmax_sp=0.000
+graphene_2SV                 E_sp=-9.3761 E_rel=nan Fmax_sp=2.098
+graphene_3SV                 E_sp=-9.0714 E_rel=nan Fmax_sp=2.564
+graphene_4vac                E_sp=-8.8364 E_rel=nan Fmax_sp=2.031
+graphene_4x4                 E_sp=-9.9268 E_rel=nan Fmax_sp=0.000
+graphene_6x6                 E_sp=-9.9268 E_rel=nan Fmax_sp=0.000
+graphene_8x8                 E_sp=-9.9268 E_rel=nan Fmax_sp=0.000
+graphene_AA_bilayer          E_sp=-9.9198 E_rel=nan Fmax_sp=0.039
+graphene_AB_bilayer          E_sp=-9.9211 E_rel=nan Fmax_sp=0.024
+graphene_DV                  E_sp=-9.5748 E_rel=nan Fmax_sp=1.586
+graphene_SV                  E_sp=-9.6533 E_rel=nan Fmax_sp=2.082
+graphene_SW                  E_sp=-9.5256 E_rel=nan Fmax_sp=11.162
+graphene_adatom              E_sp=-9.6913 E_rel=nan Fmax_sp=0.563
+graphene_bilayer_SV          E_sp=-9.7901 E_rel=nan Fmax_sp=1.774
+graphene_bilayer_strain_p2   E_sp=-9.8847 E_rel=nan Fmax_sp=0.026
+graphene_strain_m2           E_sp=-9.9087 E_rel=nan Fmax_sp=0.000
+graphene_strain_p2           E_sp=-9.8898 E_rel=nan Fmax_sp=0.000
+graphite_AB_4x4x1            E_sp=-9.9310 E_rel=nan Fmax_sp=0.035
+nanotube_5_5                 E_sp=-9.7717 E_rel=nan Fmax_sp=0.176
+sc_C_3x3x3                   E_sp=-3.1560 E_rel=nan Fmax_sp=0.000
+
+wrote work/ranking_sp.csv (24 rows)
+Spearman(E_sp, DFT) = 0.935
+Top-5 overlap = 3/5
+Top-5 MLIP: ['graphene_4x4', 'graphene_6x6', 'graphene_8x8', 'graphene_AB_bilayer', 'graphite_AB_4x4x1']
+Top-5 DFT : ['graphene_4x4', 'graphene_8x8', 'graphene_AA_bilayer', 'graphene_AB_bilayer', 'graphene_strain_p2']
+implib-gen: libcudart.so.12: failed to load library 'libcudart.so.12' via callback 'DP_cudart_dlopen'
+implib-gen: libcudart.so.12: failed to resolve symbol '__cudaUnregisterFatBinary', library failed to load

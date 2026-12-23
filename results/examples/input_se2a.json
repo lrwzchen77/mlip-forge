@@ -1,0 +1,54 @@
+{
+  "model": {
+    "type_map": ["C"],
+    "descriptor": {
+      "type": "se_e2_a",
+      "rcut": 4.8,
+      "rcut_smth": 4.3,
+      "sel": [40, 40],
+      "neuron": [25, 50, 100],
+      "axis_neuron": 12,
+      "resnet_dt": false,
+      "type_one_side": true,
+      "precision": "float64",
+      "seed": 1
+    },
+    "fitting_net": {
+      "neuron": [120, 120, 120],
+      "resnet_dt": true,
+      "seed": 1,
+      "precision": "float64"
+    }
+  },
+  "learning_rate": {
+    "type": "exp",
+    "start_lr": 0.001,
+    "decay_steps": 2000,
+    "stop_lr": 1e-6
+  },
+  "loss": {
+    "type": "ener",
+    "start_pref_e": 0.02,
+    "limit_pref_e": 1,
+    "start_pref_f": 1000,
+    "limit_pref_f": 1,
+    "start_pref_v": 0,
+    "limit_pref_v": 0
+  },
+  "training": {
+    "training_data": {
+      "systems": ["__TRAIN_A__", "__TRAIN_B__"],
+      "batch_size": "auto:32"
+    },
+    "validation_data": {
+      "systems": ["__VALID__"],
+      "batch_size": 32
+    },
+    "numb_steps": 5000,
+    "disp_freq": 100,
+    "save_freq": 500,
+    "disp_file": "lcurve.out",
+    "tensorboard": false,
+    "seed": 1
+  }
+}

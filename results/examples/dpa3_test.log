@@ -1,0 +1,23 @@
+[2026-12-23 10:27:10,241] DEEPMD WARNING To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+[2026-12-23 10:27:12,642] DEEPMD INFO    # ---------------output of dp test--------------- 
+[2026-12-23 10:27:12,642] DEEPMD INFO    # testing system : /data/mlip_work/camp/data/dft/train/graphene_2k/valid
+[2026-12-23 10:27:17,338] DEEPMD INFO    Adjust batch size from 1024 to 512
+/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py:1784: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /workspace/framework/mcPytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:183.)
+  return forward_call(*args, **kwargs)
+[2026-12-23 10:27:49,825] DEEPMD INFO    # number of test data : 200 
+[2026-12-23 10:27:49,825] DEEPMD INFO    Energy MAE         : 4.922180e-03 eV
+[2026-12-23 10:27:49,825] DEEPMD INFO    Energy RMSE        : 6.662106e-03 eV
+[2026-12-23 10:27:49,825] DEEPMD INFO    Energy MAE/Natoms  : 1.538181e-04 eV
+[2026-12-23 10:27:49,825] DEEPMD INFO    Energy RMSE/Natoms : 2.081908e-04 eV
+[2026-12-23 10:27:49,825] DEEPMD INFO    Force  MAE         : 1.980180e-02 eV/Å
+[2026-12-23 10:27:49,825] DEEPMD INFO    Force  RMSE        : 2.630636e-02 eV/Å
+[2026-12-23 10:27:49,825] DEEPMD INFO    # ----------------------------------------------- 
+[2026-12-23 10:27:49,825] DEEPMD INFO    # ----------weighted average of errors----------- 
+[2026-12-23 10:27:49,825] DEEPMD INFO    # number of systems : 1
+[2026-12-23 10:27:49,826] DEEPMD INFO    Energy MAE         : 4.922180e-03 eV
+[2026-12-23 10:27:49,826] DEEPMD INFO    Energy RMSE        : 6.662106e-03 eV
+[2026-12-23 10:27:49,826] DEEPMD INFO    Energy MAE/Natoms  : 1.538181e-04 eV
+[2026-12-23 10:27:49,826] DEEPMD INFO    Energy RMSE/Natoms : 2.081908e-04 eV
+[2026-12-23 10:27:49,826] DEEPMD INFO    Force  MAE         : 1.980180e-02 eV/Å
+[2026-12-23 10:27:49,826] DEEPMD INFO    Force  RMSE        : 2.630636e-02 eV/Å
+[2026-12-23 10:27:49,826] DEEPMD INFO    # ----------------------------------------------- 

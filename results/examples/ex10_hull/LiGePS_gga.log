@@ -1,0 +1,16 @@
+loaded 66 entries, 17 stable
+wrote /data/mlip_work/camp/examples/ex10_hull/work/hull_LiGePS_gga.csv (66 rows)
+  mp-7245-GGA              P2               e_hull=0.0000 eV/atom
+  mp-1212495-GGA           Ge4 P8           e_hull=0.0000 eV/atom
+  mp-579224-GGA            P32 S72          e_hull=0.0000 eV/atom
+  mp-572892-GGA            Ge16 S32         e_hull=0.0000 eV/atom
+  mp-32760-GGA             Li4 P20          e_hull=0.0000 eV/atom
+  mp-2646995-GGA           Li3 P1 S4        e_hull=0.0000 eV/atom
+  mp-128-GGA               Ge8              e_hull=0.0000 eV/atom
+  mp-1211324-GGA           Li28 P4 S24      e_hull=0.0000 eV/atom
+  mp-995393-GGA            Li2 S8           e_hull=0.0000 eV/atom
+  mp-1196831-GGA           S80              e_hull=0.0000 eV/atom
+PASS rows=66
+PASS finite e_above_hull 66/66
+PASS stable candidates=17
+PASS

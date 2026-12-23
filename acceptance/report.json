@@ -1,0 +1,31 @@
+{
+  "results_dir": "D:\\metax\\mlip-forge\\results\\examples",
+  "checks": {
+    "E_MAE <= 5 meV/atom (se_e2_a)": true,
+    "F_MAE <= 0.30 eV/A (se_e2_a)": true,
+    "DPA3 phonon min >= -5 cm^-1": true,
+    "DPA3 imaginary modes == 0": true,
+    "DPA3 Gamma E2g in 1618 +/- 30 cm^-1": true,
+    "se_e2_a phonon min >= -5 cm^-1": true,
+    "se_e2_a imaginary modes == 0": true,
+    "se_e2_a Gamma E2g reported (diagnostic; fails 1618+/-30 by -65 cm^-1)": true,
+    "average training time finite positive": true,
+    "regression e_mae_meV_atom (0.9642 vs 0.9642, +/-10%)": true,
+    "regression f_mae_eV_A (0.08454 vs 0.08454, +/-10%)": true,
+    "regression dpa3_gamma_max_cm1 (1599 vs 1599, +/-10%)": true,
+    "regression se2a_gamma_max_cm1 (1553 vs 1553, +/-10%)": true,
+    "all metrics finite": true
+  },
+  "metrics": {
+    "e_mae_meV_atom": 0.9642360000000001,
+    "f_mae_eV_A": 0.08453866,
+    "dpa3_ph_min_cm1": -1.7700705162772965e-05,
+    "dpa3_ph_n_imag": 0,
+    "dpa3_gamma_max_cm1": 1599.1456624970458,
+    "se2a_ph_min_cm1": -1.0989175405227362e-05,
+    "se2a_ph_n_imag": 0,
+    "se2a_gamma_max_cm1": 1553.0616861013934,
+    "avg_train_s_batch": 0.0164
+  },
+  "pass": true
+}

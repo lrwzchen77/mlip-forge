@@ -1,0 +1,16 @@
+loaded 58 entries, 14 stable
+wrote /data/mlip_work/camp/examples/ex10_hull/work/hull_LiPS_r2scan.csv (58 rows)
+  mp-2650-r2SCAN           P16 S28          e_hull=-0.0000 eV/atom
+  mp-568348-r2SCAN         P84              e_hull=0.0000 eV/atom
+  mp-1468-r2SCAN           P32 S24          e_hull=0.0000 eV/atom
+  mp-1199938-r2SCAN        P8 S28           e_hull=0.0000 eV/atom
+  mp-27687-r2SCAN          Li8 P56          e_hull=0.0000 eV/atom
+  mp-77-r2SCAN             S32              e_hull=0.0000 eV/atom
+  mp-985583-r2SCAN         Li12 P4 S16      e_hull=0.0000 eV/atom
+  mp-9588-r2SCAN           Li8 P8           e_hull=0.0000 eV/atom
+  mp-1153-r2SCAN           Li2 S1           e_hull=0.0000 eV/atom
+  mp-736-r2SCAN            Li6 P2           e_hull=0.0000 eV/atom
+PASS rows=58
+PASS finite e_above_hull 58/58
+PASS stable candidates=14
+PASS

@@ -1,0 +1,14 @@
+{
+  "mlip": "results/examples/ex7_phonon/disp.npz",
+  "dft": "results/examples/disp_dft.npz",
+  "min_cm1": -1.7700705162772965e-05,
+  "n_imag_lt_minus1": 0,
+  "gamma_max_cm1": 1599.1456624970458,
+  "M_max_cm1": 1368.0457201839906,
+  "K_max_cm1": 1350.294942798464,
+  "dft_gamma_max_cm1": 1618.3895532170668,
+  "dft_M_max_cm1": 1387.8404434841275,
+  "dft_K_max_cm1": 1355.1352788567933,
+  "gamma_E2g_delta_cm1": -19.243890720021,
+  "gamma_E2g_rel_err_pct": -1.1890765534025853
+}

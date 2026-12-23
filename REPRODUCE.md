@@ -47,10 +47,11 @@ cd ../ex5_ase/work && /data/mlip_work/venv_dpa/bin/dp --pt freeze -c /data/mlip_
 ## 5. 回传结果
 
 ```bash
+export MLIP_SSH_HOST=<c550-host> MLIP_SSH_PORT=<port> MLIP_SSH_USER=<user>
 python scripts/collect_results.py --out results
 ```
 
-凭据仅从 `~/.ssh/c500_pass` 读取，不写入仓库。
+密码从 `MLIP_SSH_PWD` 或本地 `~/.ssh/c500_pass` 读取，主机与账号均不写入仓库。
 
 ## 6. 本地验收
 

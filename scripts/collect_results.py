@@ -1,25 +1,31 @@
 #!/usr/bin/env python3
 """Collect topic 03 experimental artifacts from the C550 instance.
 
-Credentials are read from ~/.ssh/c500_pass at runtime and never written into
-this repository. Uses Paramiko exec channel (SFTP is disabled on this host).
+Connection parameters come from environment variables (MLIP_SSH_HOST,
+MLIP_SSH_PORT, MLIP_SSH_USER); the password is read from MLIP_SSH_PWD or the
+local file ~/.ssh/c500_pass. No credentials or host addresses are stored in
+this repository. Uses the Paramiko exec channel (SFTP is disabled on this host).
 """
 from __future__ import annotations
 
 import argparse
 import base64
 import io
+import os
 import pathlib
 import tarfile
 
 import paramiko
 
-HOST, PORT, USER = "36.150.116.130", 32222, "root+vm-dNDMfArKeoTL19q2"
+HOST = os.environ["MLIP_SSH_HOST"]
+PORT = int(os.environ.get("MLIP_SSH_PORT", "22"))
+USER = os.environ["MLIP_SSH_USER"]
 ENV = "export PATH=/data/mlip_work/venv/bin:/opt/conda/bin:$PATH\n"
 
 
 def connect():
-    pwd = (pathlib.Path.home() / ".ssh" / "c500_pass").read_text().strip()
+    pwd = os.environ.get("MLIP_SSH_PWD") or (
+        pathlib.Path.home() / ".ssh" / "c500_pass").read_text().strip()
     c = paramiko.SSHClient()
     c.set_missing_host_key_policy(paramiko.AutoAddPolicy())
     c.connect(HOST, port=PORT, username=USER, password=pwd, timeout=25,

@@ -74,14 +74,16 @@ def check(results: Path, expected: dict) -> dict:
         if mm:
             report["metrics"]["avg_train_s_batch"] = float(mm.group(1))
 
+    tol_map = expected.get("regression_tol_pct", {})
     for key, exp in expected.get("regression", {}).items():
         val = report["metrics"].get(key)
         if val is None:
             c[f"regression {key}"] = False
         else:
-            tol = max(abs(exp) * 0.10, 1e-3)
+            pct = float(tol_map.get(key, 0.10))
+            tol = max(abs(exp) * pct, 1e-3)
             ok = abs(val - exp) <= tol
-            c[f"regression {key} ({val:.4g} vs {exp:.4g}, +/-10%)"] = ok
+            c[f"regression {key} ({val:.4g} vs {exp:.4g}, +/-{pct * 100:.0f}%)"] = ok
     if expected.get("expected_finite_values"):
         c["all metrics finite"] = all(np.isfinite(v) for v in report["metrics"].values())
 

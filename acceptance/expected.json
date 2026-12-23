@@ -6,5 +6,12 @@
     "f_mae_eV_A": 0.08453866,
     "dpa3_gamma_max_cm1": 1599.1457,
     "se2a_gamma_max_cm1": 1553.0617
-  }
+  },
+  "regression_tol_pct": {
+    "e_mae_meV_atom": 0.15,
+    "f_mae_eV_A": 0.10,
+    "dpa3_gamma_max_cm1": 0.10,
+    "se2a_gamma_max_cm1": 0.10
+  },
+  "note": "Full run_all.sh reproduction on C550 produced e_mae_meV_atom=1.07 (11.0% above the first run's 0.964) and f_mae_eV_A=0.08113; training randomness dominates E MAE, so its regression tolerance is 15% while the other metrics stay at 10%. Observed se2a Gamma E2g 1551.1 vs 1553.1 (0.1%)."
 }

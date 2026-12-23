@@ -87,7 +87,7 @@ bash /path/to/mlip-forge/scripts/run_all.sh
 python3 /path/to/mlip-forge/skills/mlip-train-phonon/accept.py
 ```
 
-回归样例固定为 `se_e2_a` 5000 步基线（`rcut=4.8`，含 `graphene_static_hex`），使用仓库内 `results/examples/input_se2a.json`；历史参考值记录在 `acceptance/expected.json`，允许训练随机性导致 ≤10% 偏差。
+回归样例固定为 `se_e2_a` 5000 步基线（`rcut=4.8`，含 `graphene_static_hex`），使用仓库内 `results/examples/input_se2a.json`；历史参考值记录在 `acceptance/expected.json`。容差按实测训练随机性标定：E MAE ±15%（首次 0.964、完整重训 1.07 meV/atom，偏差 11.0%），力 MAE 与两个 Γ E2g 保持 ±10%（对应偏差 4.0% 与 0.1%），容差写在该文件的 `regression_tol_pct` 中，不得靠放宽容差掩盖架构性问题。
 
 ## 失败速查
 

@@ -10,7 +10,7 @@
     "se_e2_a imaginary modes == 0": true,
     "se_e2_a Gamma E2g reported (diagnostic; fails 1618+/-30 by -65 cm^-1)": true,
     "average training time finite positive": true,
-    "regression e_mae_meV_atom (0.9642 vs 0.9642, +/-10%)": true,
+    "regression e_mae_meV_atom (0.9642 vs 0.9642, +/-15%)": true,
     "regression f_mae_eV_A (0.08454 vs 0.08454, +/-10%)": true,
     "regression dpa3_gamma_max_cm1 (1599 vs 1599, +/-10%)": true,
     "regression se2a_gamma_max_cm1 (1553 vs 1553, +/-10%)": true,
